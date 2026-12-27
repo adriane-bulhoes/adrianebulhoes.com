@@ -35,14 +35,14 @@ const linkLabel = lang === 'en' ? 'View project' : 'Ver projecto';
     display: flex;
     flex-direction: column;
     background: var(--obsidian);
-    border: 1px solid rgba(200, 232, 240, 0.06);
+    border: 1px solid rgba(243,220,196, 0.06);
     border-radius: 3px;
     overflow: hidden;
     text-decoration: none;
     color: inherit;
     transition: background 0.3s, border-color 0.3s;
   }
-  .pteaser:hover { background: var(--deep-rock); border-color: rgba(200, 232, 240, 0.16); }
+  .pteaser:hover { background: var(--deep-rock); border-color: rgba(243,220,196, 0.16); }
 
   .pteaser-vis { height: 200px; overflow: hidden; flex-shrink: 0; }
   .pteaser-body { padding: 2rem; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
@@ -70,7 +70,7 @@ const linkLabel = lang === 'en' ? 'View project' : 'Ver projecto';
   .pteaser-title { font-family: var(--ff-serif); font-size: 1.9rem; font-weight: 300; line-height: 1; color: var(--glacier-pale); }
   .pteaser-title em { font-style: italic; color: var(--mineral-pale); }
   .pteaser-coords { font-size: 0.6rem; letter-spacing: 0.1em; color: var(--text-dim); }
-  .pteaser-summary { font-size: 0.82rem; line-height: 1.7; color: #6a9aaa; font-weight: 300; flex: 1; }
+  .pteaser-summary { font-size: 0.82rem; line-height: 1.7; color: #a8907f; font-weight: 300; flex: 1; }
   .pteaser-link { font-size: 0.58rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--glacier-deep); margin-top: 0.5rem; transition: color 0.3s; }
   .pteaser-link::after { content: ' →'; }
   .pteaser:hover .pteaser-link { color: var(--glacier-pale); }

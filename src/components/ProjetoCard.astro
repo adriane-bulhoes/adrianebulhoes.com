@@ -87,7 +87,7 @@ const statusClass = status.replace(/\s+/g, '-');
   .status-badge.completed { color: var(--glacier-mid); border: 1px solid rgba(138, 196, 212, 0.3); }
   .status-badge.planned { color: var(--text-dim); border: 1px solid rgba(143, 176, 189, 0.25); }
 
-  .proj-prose :global(p) { font-size: 0.88rem; line-height: 1.95; color: #6a9aaa; margin-bottom: 1.4rem; font-weight: 300; }
+  .proj-prose :global(p) { font-size: 0.88rem; line-height: 1.95; color: #a8907f; margin-bottom: 1.4rem; font-weight: 300; }
   .proj-prose :global(p strong) { color: var(--glacier-pale); font-weight: 400; }
   .proj-prose :global(blockquote) {
     font-family: var(--ff-serif);
@@ -121,7 +121,7 @@ const statusClass = status.replace(/\s+/g, '-');
   .proj-prose :global(li) {
     font-size: 0.88rem;
     line-height: 1.85;
-    color: #6a9aaa;
+    color: #a8907f;
     font-weight: 300;
     margin-bottom: 0.3rem;
   }
@@ -140,7 +140,7 @@ const statusClass = status.replace(/\s+/g, '-');
     letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--glacier-deep);
-    border-bottom: 1px solid rgba(74, 154, 176, 0.25);
+    border-bottom: 1px solid rgba(224,113,47, 0.25);
     padding: 0.5rem 0.8rem;
     text-align: left;
     white-space: nowrap;
@@ -148,7 +148,7 @@ const statusClass = status.replace(/\s+/g, '-');
   .proj-prose :global(td) {
     color: var(--text-dim);
     padding: 0.45rem 0.8rem;
-    border-bottom: 1px solid rgba(200, 232, 240, 0.05);
+    border-bottom: 1px solid rgba(243,220,196, 0.05);
   }
   .proj-prose :global(tr:last-child td) { border-bottom: none; }
   .proj-prose :global(strong td),
@@ -159,7 +159,7 @@ const statusClass = status.replace(/\s+/g, '-');
     font-family: 'DM Mono', monospace;
     font-size: 0.8em;
     color: var(--glacier-pale);
-    background: rgba(74, 154, 176, 0.1);
+    background: rgba(224,113,47, 0.1);
     padding: 0.12em 0.45em;
     border-radius: 2px;
   }
@@ -167,7 +167,7 @@ const statusClass = status.replace(/\s+/g, '-');
   /* Code blocks */
   .proj-prose :global(pre) {
     background: var(--basalt);
-    border: 1px solid rgba(200, 232, 240, 0.07);
+    border: 1px solid rgba(243,220,196, 0.07);
     border-radius: 0 0 2px 2px;
     padding: 1.2rem;
     overflow-x: auto;
@@ -184,7 +184,7 @@ const statusClass = status.replace(/\s+/g, '-');
 
   /* Collapsible code blocks */
   .proj-prose :global(details) {
-    border: 1px solid rgba(200, 232, 240, 0.08);
+    border: 1px solid rgba(243,220,196, 0.08);
     border-radius: 2px;
     margin: 1.5rem 0;
     overflow: hidden;
@@ -196,7 +196,7 @@ const statusClass = status.replace(/\s+/g, '-');
     color: var(--glacier-deep);
     padding: 0.85rem 1.2rem;
     cursor: pointer;
-    background: rgba(74, 154, 176, 0.05);
+    background: rgba(224,113,47, 0.05);
     list-style: none;
     display: flex;
     align-items: center;
@@ -212,7 +212,7 @@ const statusClass = status.replace(/\s+/g, '-');
     color: var(--lava-glow);
   }
   .proj-prose :global(details[open] summary::before) { transform: rotate(90deg); }
-  .proj-prose :global(summary:hover) { background: rgba(74, 154, 176, 0.1); }
+  .proj-prose :global(summary:hover) { background: rgba(224,113,47, 0.1); }
 
   /* Images */
   .proj-prose :global(figure) { margin: 2rem 0; padding: 0; }
@@ -220,7 +220,7 @@ const statusClass = status.replace(/\s+/g, '-');
     width: 100%;
     height: auto;
     display: block;
-    border: 1px solid rgba(200, 232, 240, 0.08);
+    border: 1px solid rgba(243,220,196, 0.08);
     border-radius: 2px;
   }
   .proj-prose :global(figcaption) {
@@ -235,7 +235,7 @@ const statusClass = status.replace(/\s+/g, '-');
     width: 100%;
     aspect-ratio: 16 / 7;
     background: var(--basalt);
-    border: 1px solid rgba(200, 232, 240, 0.06);
+    border: 1px solid rgba(243,220,196, 0.06);
     border-radius: 2px;
     display: flex;
     flex-direction: column;
@@ -252,7 +252,7 @@ const statusClass = status.replace(/\s+/g, '-');
   .proj-prose :global(.proj-img-placeholder code) {
     font-size: 0.65rem;
     color: var(--glacier-deep);
-    background: rgba(74, 154, 176, 0.08);
+    background: rgba(224,113,47, 0.08);
     padding: 0.2em 0.7em;
     border-radius: 2px;
     font-family: 'DM Mono', monospace;
@@ -268,7 +268,7 @@ const statusClass = status.replace(/\s+/g, '-');
     letter-spacing: 0.12em;
     text-transform: uppercase;
     padding: 0.3em 0.8em;
-    border: 1px solid rgba(74, 154, 176, 0.25);
+    border: 1px solid rgba(224,113,47, 0.25);
     border-radius: 1px;
     color: var(--glacier-deep);
   }

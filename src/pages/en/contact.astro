@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 <BaseLayout title="Contact — Adriane Bulhões" lang="en" description="Master's student in volcanology and geological risks. Scientific collaborations and questions about geology and Earth sciences. Let's talk.">
   <div class="contact-page">
     <div class="contact-bg-text" aria-hidden="true">talk</div>
-    <div class="glow" style="width:700px;height:700px;background:rgba(74,154,176,.08);top:-200px;right:-250px;animation-delay:-6s;"></div>
+    <div class="glow" style="width:700px;height:700px;background:rgba(224,113,47,.08);top:-200px;right:-250px;animation-delay:-6s;"></div>
     <div class="glow" style="width:400px;height:400px;background:rgba(192,90,32,.05);bottom:-100px;left:-100px;animation-delay:-15s;"></div>
 
     <div class="contact-grid">
@@ -104,7 +104,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     font-family: var(--ff-serif);
     font-size: 22vw;
     font-weight: 300;
-    color: rgba(200, 232, 240, 0.025);
+    color: rgba(243,220,196, 0.025);
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -134,7 +134,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     align-items: center;
     gap: 1.2rem;
     padding: 1.4rem 1.6rem;
-    border: 1px solid rgba(200, 232, 240, 0.08);
+    border: 1px solid rgba(243,220,196, 0.08);
     border-radius: 3px;
     text-decoration: none;
     color: var(--text-bright);
@@ -143,12 +143,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     position: relative;
     overflow: hidden;
   }
-  .contact-card::before { content: ''; position: absolute; inset: 0; left: -100%; background: linear-gradient(to right, transparent, rgba(74, 154, 176, 0.08), transparent); transition: left 0.5s ease; }
+  .contact-card::before { content: ''; position: absolute; inset: 0; left: -100%; background: linear-gradient(to right, transparent, rgba(224,113,47, 0.08), transparent); transition: left 0.5s ease; }
   .contact-card:hover::before { left: 100%; }
-  .contact-card:hover { border-color: rgba(200, 232, 240, 0.2); background: var(--deep-rock); }
+  .contact-card:hover { border-color: rgba(243,220,196, 0.2); background: var(--deep-rock); }
   .contact-card.primary { background: var(--glacier-deep); border-color: var(--glacier-deep); color: var(--basalt); }
   .contact-card.primary:hover { background: var(--glacier-mid); border-color: var(--glacier-mid); color: var(--basalt); }
-  .cc-icon { width: 36px; height: 36px; border: 1px solid rgba(200, 232, 240, 0.15); border-radius: 2px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .cc-icon { width: 36px; height: 36px; border: 1px solid rgba(243,220,196, 0.15); border-radius: 2px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .contact-card.primary .cc-icon { border-color: rgba(12, 15, 15, 0.3); }
   .cc-label { font-size: 0.58rem; letter-spacing: 0.2em; text-transform: uppercase; color: inherit; opacity: 0.6; margin-bottom: 0.2rem; }
   .cc-value { font-size: 0.82rem; color: inherit; }
