@@ -15,9 +15,9 @@ const WAVES: Wave[] = [
   { y: 0.18, amp: 55, freq: 0.0022, spd: 0.00012, off: 0, col: 'rgba(30,110,110,', a: 0.022 },
   { y: 0.32, amp: 70, freq: 0.0018, spd: 0.00009, off: 2.1, col: 'rgba(42,90,106,', a: 0.028 },
   { y: 0.50, amp: 80, freq: 0.0015, spd: 0.00007, off: 4.3, col: 'rgba(26,50,70,', a: 0.025 },
-  { y: 0.68, amp: 65, freq: 0.0020, spd: 0.00011, off: 1.2, col: 'rgba(20,80,80,', a: 0.02 },
-  { y: 0.82, amp: 50, freq: 0.0025, spd: 0.00014, off: 3.5, col: 'rgba(42,90,106,', a: 0.018 },
-  { y: 0.95, amp: 40, freq: 0.0028, spd: 0.00016, off: 5.8, col: 'rgba(30,110,110,', a: 0.015 },
+  { y: 0.68, amp: 65, freq: 0.0020, spd: 0.00011, off: 1.2, col: 'rgba(120,56,24,', a: 0.03 },
+  { y: 0.82, amp: 50, freq: 0.0025, spd: 0.00014, off: 3.5, col: 'rgba(160,72,28,', a: 0.03 },
+  { y: 0.95, amp: 40, freq: 0.0028, spd: 0.00016, off: 5.8, col: 'rgba(192,90,32,', a: 0.035 },
 ];
 
 export default function WaveCanvas() {

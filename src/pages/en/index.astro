@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StratumDivider from '../../components/StratumDivider.astro';
+import VolcanoSection from '../../components/VolcanoSection.astro';
 import { monthYearEN } from '../../lib/format-date';
 
 const latestNotes = (
@@ -11,44 +12,28 @@ const latestNotes = (
   .slice(0, 3);
 ---
 
-<BaseLayout title="Adriane Bulhões — Earth Sciences Researcher" lang="en" description="Earth sciences researcher. Geology, ocean and remote sensing, from the rocks of Bahia to the volcanic coasts of Oceania.">
+<BaseLayout title="Adriane Bulhões — Volcanology and Geological Risks" lang="en" description="Master's student in Volcanology and Geological Risks at the University of the Azores. Volcanism, earthquakes, geophysics and remote sensing.">
   <!-- HERO -->
   <section class="hero">
     <div class="strata" aria-hidden="true">
-      <svg viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg1" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#1e2e2e" stop-opacity="0" />
-            <stop offset="100%" stop-color="#1e2e2e" stop-opacity=".9" />
-          </linearGradient>
-        </defs>
-        <g fill="none" stroke-width="1">
-          <path d="M0,80 Q150,70 300,90 Q450,110 600,85" stroke="#4a9ab0" opacity=".6" />
-          <path d="M0,160 Q100,145 250,170 Q400,195 600,158" stroke="#3a7a8a" opacity=".5" />
-          <path d="M0,240 Q200,225 350,248 Q500,270 600,238" stroke="#2a5a6a" opacity=".45" />
-          <path d="M0,340 Q120,320 280,345 Q440,368 600,330" stroke="#c05a20" opacity=".3" />
-          <path d="M0,420 Q180,400 320,428 Q460,455 600,415" stroke="#4a9ab0" opacity=".4" />
-          <path d="M0,520 Q140,498 300,525 Q460,550 600,510" stroke="#3a7a8a" opacity=".35" />
-          <path d="M0,630 Q160,608 310,635 Q460,660 600,618" stroke="#b8922a" opacity=".25" />
-          <path d="M0,740 Q130,718 290,742 Q450,765 600,726" stroke="#4a9ab0" opacity=".3" />
-        </g>
-        <rect width="600" height="900" fill="url(#sg1)" />
-      </svg>
+      <VolcanoSection />
     </div>
-    <div class="glow" style="width:700px;height:700px;background:rgba(42,90,106,.12);top:-200px;right:-250px;animation-delay:-7s;"></div>
-    <div class="glow" style="width:400px;height:400px;background:rgba(192,90,32,.07);bottom:-100px;left:5%;animation-delay:-14s;"></div>
+    <div class="glow" style="width:700px;height:700px;background:rgba(192,90,32,.13);top:-200px;right:-250px;animation-delay:-7s;"></div>
+    <div class="glow" style="width:400px;height:400px;background:rgba(42,90,106,.1);bottom:-100px;left:5%;animation-delay:-14s;"></div>
     <div class="hero-coords">
-      <strong>37°S · 175°E</strong>Waiheke Island, NZ<br /><br />
+      <strong>38°N · 28°W</strong>Azores, PT<br /><br />
       <strong>12°57'S · 38°37'W</strong>Salvador, Bahia, BR
     </div>
     <div class="hero-eyebrow">Earth Sciences Researcher</div>
     <h1 class="hero-name">Adriane<br />Bul<span class="lava">hões</span></h1>
-    <p class="hero-sub">Geology. Ocean. Remote sensing.<br />From the rocks of Bahia to the volcanic coasts of Oceania.<br />Earth and environmental sciences, between the field and the satellite.</p>
+    <p class="hero-role">Master's student in Volcanology and Geological Risks<br /><span>University of the Azores</span></p>
+    <p class="hero-sub">Volcanism. Earthquakes. Geophysics.</p>
     <div class="hero-tags">
-      <span class="tag tag-solid">Earth Sciences</span>
-      <span class="tag tag-outline">Geology</span>
+      <span class="tag tag-solid">Volcanology</span>
+      <span class="tag tag-outline">Earthquakes</span>
       <span class="tag tag-outline">Remote Sensing</span>
-      <span class="tag tag-outline">Google Earth Engine</span>
+      <span class="tag tag-outline">Geological Risks</span>
+      <span class="tag tag-outline">Geophysics</span>
       <span class="tag tag-lava">MSc in progress</span>
     </div>
     <div class="scroll-hint">Explore</div>
@@ -59,11 +44,11 @@ const latestNotes = (
   <!-- INTRO -->
   <div class="intro-strip">
     <div class="reveal">
-      <h2 class="intro-quote">I grew up between roots and <em>tide</em>.</h2>
+      <h2 class="intro-quote">From tide to <em>magma</em>.</h2>
     </div>
     <div class="intro-body reveal" style="transition-delay:.12s">
-      <p>I grew up between Salvador and the Island of Bom Jesus dos Passos, in a family of <strong>shellfish gatherers and fishers</strong>. The ocean came first. Geology came on its own, shortly after.</p>
-      <p>I now live on Waiheke Island, in New Zealand, where the coastal volcanic geology gives me a new way of looking at the same questions. Three countries. Three different relationships between a community and its environment.</p>
+      <p>I grew up between Salvador and the Island of Bom Jesus dos Passos, in a family of <strong>shellfish gatherers and fishers</strong>. The sea was the beginning. The fascination with volcanoes and rocks came on its own, while I was still a child.</p>
+      <p>After Ireland and New Zealand, I now live in the Azores, Portugal, islands of volcanoes and earthquakes, where I am doing my <strong>master's in Volcanology and Geological Risks</strong>. Four countries. Four different relationships between a community and its environment.</p>
       <a href="/en/about" class="intro-cta">Learn my story</a>
     </div>
   </div>
@@ -161,7 +146,7 @@ const latestNotes = (
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    padding: 0 3rem 5.5rem;
+    padding: 7.5rem 3rem 5.5rem;
     position: relative;
     z-index: 10;
     overflow: hidden;
@@ -174,7 +159,9 @@ const latestNotes = (
     width: 42%;
     pointer-events: none;
     overflow: hidden;
-    opacity: 0.18;
+    opacity: 0.38;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 35%);
+    mask-image: linear-gradient(to right, transparent, #000 35%);
   }
   .hero-coords {
     position: absolute;
@@ -223,6 +210,17 @@ const latestNotes = (
     animation: fadeUp 0.9s ease forwards 0.45s;
   }
   .hero-name .lava { color: var(--lava-bright); }
+  .hero-role {
+    font-size: clamp(0.8rem, 1.3vw, 1rem);
+    letter-spacing: 0.04em;
+    line-height: 1.7;
+    color: var(--text-bright);
+    margin-bottom: 1.4rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards 0.55s;
+  }
+  .hero-role span { color: var(--mineral-pale); }
   .hero-sub {
     font-family: var(--ff-serif);
     font-style: italic;

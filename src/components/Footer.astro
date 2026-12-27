@@ -6,7 +6,7 @@ const { lang = 'pt' } = Astro.props;
 ---
 
 <footer>
-  <p>Adriane Bulhões · Salvador, Bahia · Waiheke, NZ</p>
-  <span class="footer-element">{lang === 'en' ? 'Earth, water, science.' : 'Terra, água, ciência.'}</span>
-  <p>{lang === 'en' ? 'Geology · Ocean · Earth Sciences' : 'Geologia · Oceano · Ciências da Terra'}</p>
+  <p>Adriane Bulhões · {lang === 'en' ? 'Azores' : 'Açores'}, PT</p>
+  <span class="footer-element">{lang === 'en' ? 'Earth, fire, science.' : 'Terra, fogo, ciência.'}</span>
+  <p>{lang === 'en' ? 'Volcanism · Earthquakes · Geophysics' : 'Vulcanismo · Sismos · Geofísica'}</p>
 </footer>

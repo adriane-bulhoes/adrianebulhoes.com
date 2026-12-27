@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import StratumDivider from '../components/StratumDivider.astro';
+import VolcanoSection from '../components/VolcanoSection.astro';
 import { monthYear } from '../lib/format-date';
 
 const latestNotes = (
@@ -11,44 +12,28 @@ const latestNotes = (
   .slice(0, 3);
 ---
 
-<BaseLayout title="Adriane Bulhões — Investigadora em Ciências da Terra">
+<BaseLayout title="Adriane Bulhões — Vulcanologia e Riscos Geológicos" description="Mestranda em Vulcanologia e Riscos Geológicos na Universidade dos Açores. Vulcanismo, sismos, geofísica e detecção remota.">
   <!-- HERO -->
   <section class="hero">
     <div class="strata" aria-hidden="true">
-      <svg viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="sg1" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stop-color="#1e2e2e" stop-opacity="0" />
-            <stop offset="100%" stop-color="#1e2e2e" stop-opacity=".9" />
-          </linearGradient>
-        </defs>
-        <g fill="none" stroke-width="1">
-          <path d="M0,80 Q150,70 300,90 Q450,110 600,85" stroke="#4a9ab0" opacity=".6" />
-          <path d="M0,160 Q100,145 250,170 Q400,195 600,158" stroke="#3a7a8a" opacity=".5" />
-          <path d="M0,240 Q200,225 350,248 Q500,270 600,238" stroke="#2a5a6a" opacity=".45" />
-          <path d="M0,340 Q120,320 280,345 Q440,368 600,330" stroke="#c05a20" opacity=".3" />
-          <path d="M0,420 Q180,400 320,428 Q460,455 600,415" stroke="#4a9ab0" opacity=".4" />
-          <path d="M0,520 Q140,498 300,525 Q460,550 600,510" stroke="#3a7a8a" opacity=".35" />
-          <path d="M0,630 Q160,608 310,635 Q460,660 600,618" stroke="#b8922a" opacity=".25" />
-          <path d="M0,740 Q130,718 290,742 Q450,765 600,726" stroke="#4a9ab0" opacity=".3" />
-        </g>
-        <rect width="600" height="900" fill="url(#sg1)" />
-      </svg>
+      <VolcanoSection />
     </div>
-    <div class="glow" style="width:700px;height:700px;background:rgba(42,90,106,.12);top:-200px;right:-250px;animation-delay:-7s;"></div>
-    <div class="glow" style="width:400px;height:400px;background:rgba(192,90,32,.07);bottom:-100px;left:5%;animation-delay:-14s;"></div>
+    <div class="glow" style="width:700px;height:700px;background:rgba(192,90,32,.13);top:-200px;right:-250px;animation-delay:-7s;"></div>
+    <div class="glow" style="width:400px;height:400px;background:rgba(42,90,106,.1);bottom:-100px;left:5%;animation-delay:-14s;"></div>
     <div class="hero-coords">
-      <strong>37°S · 175°E</strong>Waiheke Island, NZ<br /><br />
+      <strong>38°N · 28°W</strong>Açores, PT<br /><br />
       <strong>12°57'S · 38°37'W</strong>Salvador, Bahia, BR
     </div>
     <div class="hero-eyebrow">Investigadora em Ciências da Terra</div>
     <h1 class="hero-name">Adriane<br />Bul<span class="lava">hões</span></h1>
-    <p class="hero-sub">Geologia. Oceano. Detecção remota.<br />Das rochas da Bahia às costas vulcânicas da Oceania.<br />Ciências da Terra e do ambiente, entre o campo e o satélite.</p>
+    <p class="hero-role">Mestranda em Vulcanologia e Riscos Geológicos<br /><span>Universidade dos Açores</span></p>
+    <p class="hero-sub">Vulcanismo. Sismos. Geofísica.</p>
     <div class="hero-tags">
-      <span class="tag tag-solid">Ciências da Terra</span>
-      <span class="tag tag-outline">Geologia</span>
+      <span class="tag tag-solid">Vulcanologia</span>
+      <span class="tag tag-outline">Sismos</span>
       <span class="tag tag-outline">Detecção Remota</span>
-      <span class="tag tag-outline">Google Earth Engine</span>
+      <span class="tag tag-outline">Riscos Geológicos</span>
+      <span class="tag tag-outline">Geofísica</span>
       <span class="tag tag-lava">MSc em construção</span>
     </div>
     <div class="scroll-hint">Explorar</div>
@@ -59,11 +44,11 @@ const latestNotes = (
   <!-- INTRO -->
   <div class="intro-strip">
     <div class="reveal">
-      <h2 class="intro-quote">Cresci entre raízes e <em>maré</em>.</h2>
+      <h2 class="intro-quote">Da maré ao <em>magma</em>.</h2>
     </div>
     <div class="intro-body reveal" style="transition-delay:.12s">
-      <p>Cresci entre Salvador e a Ilha de Bom Jesus dos Passos, numa família de <strong>marisqueiros e pescadores</strong>. O oceano veio primeiro. A geologia veio por conta própria, logo a seguir.</p>
-      <p>Vivo agora em Waiheke Island, na Nova Zelândia, onde a geologia vulcânica costeira me dá uma nova forma de ver as mesmas perguntas. Três países. Três relações diferentes entre uma comunidade e o seu ambiente.</p>
+      <p>Cresci entre Salvador e a Ilha de Bom Jesus dos Passos, numa família de <strong>marisqueiros e pescadores</strong>. O mar foi o começo. O fascínio pelos vulcões e pelas rochas veio por conta própria, ainda em criança.</p>
+      <p>Depois da Irlanda e da Nova Zelândia, vivo agora nos Açores, em Portugal, ilhas de vulcões e sismos, onde faço o <strong>mestrado em Vulcanologia e Riscos Geológicos</strong>. Quatro países. Quatro relações diferentes entre uma comunidade e o seu ambiente.</p>
       <a href="/sobre" class="intro-cta">Conhecer a minha história</a>
     </div>
   </div>
@@ -164,7 +149,7 @@ const latestNotes = (
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
-    padding: 0 3rem 5.5rem;
+    padding: 7.5rem 3rem 5.5rem;
     position: relative;
     z-index: 10;
     overflow: hidden;
@@ -177,7 +162,9 @@ const latestNotes = (
     width: 42%;
     pointer-events: none;
     overflow: hidden;
-    opacity: 0.18;
+    opacity: 0.38;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 35%);
+    mask-image: linear-gradient(to right, transparent, #000 35%);
   }
   .hero-coords {
     position: absolute;
@@ -227,6 +214,17 @@ const latestNotes = (
   }
   .hero-name em { font-style: italic; color: var(--glacier-mid); font-weight: 300; }
   .hero-name .lava { color: var(--lava-bright); }
+  .hero-role {
+    font-size: clamp(0.8rem, 1.3vw, 1rem);
+    letter-spacing: 0.04em;
+    line-height: 1.7;
+    color: var(--text-bright);
+    margin-bottom: 1.4rem;
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards 0.55s;
+  }
+  .hero-role span { color: var(--mineral-pale); }
   .hero-sub {
     font-family: var(--ff-serif);
     font-style: italic;
